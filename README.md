@@ -1,59 +1,53 @@
-# Hi, I'm MohammadSaleh NooraniZadeh, but call me Saleh 👋🏻
-AI Automation Enthusiast | Agentic AI Builder | Product-Minded Technologist
+# Saleh Noorani — AI Workflow & Automation Specialist
 
-I design and build AI-powered workflows, agents, and automation systems that help businesses reduce manual work and improve decision-making.
+  Designing intelligent workflows. Building autonomous agents. Bridging code, content, and culture.
 
-## Current Focus
-* AI Automation with n8n
-* Agentic AI Systems
-* OpenAI Agents SDK
-* LangGraph
-* MCP (Model Context Protocol)
-* Python
-* Product Management
+  I'm an AI Workflow & Automation Specialist who helps businesses reduce manual work and make smarter decisions
+  through AI-powered automation. From production n8n pipelines at a crypto exchange to translating 40+ books
+  (including The Midnight Library at 131 printings), I bring a rare blend of technical depth, product thinking, and
+  creative execution.
 
-## What I'm Building
-* AI-powered business automation workflows
-* Multi-agent systems
-* Research and analysis agents
-* Content automation pipelines
-* AI tools for startups and small businesses
+  ────────────────────────────────────
 
-## Background
-My background combines engineering, business, content creation, and AI automation.
+  ## ⚡ Current Focus
 
-I have experience in:
-* Electrical Engineering
-* Business Development
-* Cryptocurrency Journalism
-* Product Management
-* AI Automation
+  • Building multi-agent systems with n8n, LangGraph, and OpenAI Agents SDK\
+  • Self-hosting agent infrastructure on VPS (Hermes Agent, n8n, LangGraph)\
+  • MCP (Model Context Protocol) and tool-augmented LLMs\
+  • Python-based automation and AI workflow design
 
-## Tech Stack
-* Python
-* n8n
-* OpenAI APIs
-* LangGraph
-* OpenAI Agents SDK
-* MCP
-* Git & GitHub
-* REST APIs
 
-## Connect With Me
-Always interested in discussing AI automation, agentic systems, product strategy, and startup ideas.
-LinkedIn: https://www.linkedin.com/in/salehnoorani/
-Telegram: https://t.me/SalehNoorani
-<!--
-**SalehNoorani/SalehNoorani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  ────────────────────────────────────                                                                        
+  ## 📚 What I Do
 
-Here are some ideas to get you started:
+  • Production automation — Built real-time crypto news pipelines at Bit24, processing thousands of events daily\
+  • Multi-agent systems — Designing autonomous agent swarms for research, content, and decision support\
+  • Content automation — Pipelines that research, draft, edit, and publish at scale\
+  • Book translation — 40+ translated titles; The Midnight Library alone sold over 130,000 copies worldwide in Persian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ────────────────────────────────────
+
+  ## 🛠️ Tech Stack
+
+  Python · n8n · LangGraph · OpenAI Agents SDK · MCP · Hermes Agent · Git · REST APIs · VPS / Docker
+
+  ────────────────────────────────────
+
+  ## 🌍 Background
+
+    Engineering  Electrical Engineering foundation                                                                     
+    Business     Product management, business development                                                              
+    Content      Cryptocurrency journalism, book translation                                                           
+    AI           Automation & agentic systems since the wave began                                                     
+    Languages    فارسی (Farsi) · English                                                                               
+
+
+  Currently relocating to Armenia — building location-independent AI infrastructure.
+
+
+  ────────────────────────────────────
+
+  ## 📬 Connect
+  • [LinkedIn](https://www.linkedin.com/in/salehnoorani/)\
+  • [Telegram](https://t.me/SalehNoorani)\
+  • Open to discussing automation, agentic systems, product strategy, and startup ideas.
